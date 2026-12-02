@@ -1,19 +1,19 @@
 <h1 align="center">Hi 👋, I'm Akash Belekar</h1>
 <h3 align="center">A passionate iOS developer from India</h3>
 
-- 🔭 I’m currently working on **Custom Library For Authentications**
+- 🔭 I’m currently working on **Creating apps for iOS**
 
-- 🌱 I’m currently learning **Java, SwiftUI, Animation**
+- 🌱 I’m currently learning **SwiftUI, Animation**
 
 - 👯 I’m looking to collaborate on **MechUni Application**
 
-- 📫 How to reach me **akkibelekar28@gmail.com, akash_belekar_2428**
+- 📫 How to reach me **akashbelekar108@gmail.com, akash_belekar_2428**
 
 - 🥷🏻 Now start working on **SwiftUI**
 
-- 👨🏻‍💻 I’m currently learning **Flutter Technology**
+- 👨🏻‍💻 I’m currently developing **JapaMala App**
   
-- 📞 Reach out to me **95525724**
+- 📞 Reach out to me **9552572428**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
